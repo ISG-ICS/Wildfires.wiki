@@ -11,7 +11,8 @@
 
    <img src="http://ww3.sinaimg.cn/large/006y8mN6ly1g696uvknq1j30v30u0gpm.jpg" width=50% height=50% />
 
-  And you can see that the number behind the selected task has increased by 1
+  The selected task is now running and you can see that the number behind that task has increased by 1
+  which means there is a task of this kind running
 
 - Kill a running task
 
