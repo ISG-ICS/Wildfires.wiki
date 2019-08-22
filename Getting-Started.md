@@ -11,6 +11,8 @@
 
    <img src="http://ww3.sinaimg.cn/large/006y8mN6ly1g696uvknq1j30v30u0gpm.jpg" width=50% height=50% />
 
+  And you can see that the number behind the selected task has increased by 1
+
 - Kill a running task
 
    <img src="http://ww1.sinaimg.cn/large/006y8mN6ly1g697ce4qjcj30se0xiq6m.jpg" width=50% height=50% />
