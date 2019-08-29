@@ -4,6 +4,9 @@
 
 ### About
 - TextCNN module
+
+
+
 - Dataset Preparation
 - Word Embedding
 - Training & Testing
