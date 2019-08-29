@@ -1,1 +1,7 @@
-Welcome to the Wildfires wiki!
+# Welcome to the Wildfires wiki!
+
+- [Quick Start]() (Use Wildfires in our website!)
+- Documentation (Technique for our Wildfires platform!)
+    - [Fronend Layer Usage](https://github.com/Yicong-Huang/Wildfires/wiki/Frontend-Layers-Usage)
+    - [Task Manager Usage](https://github.com/Yicong-Huang/Wildfires/wiki/Usage-Of-Task-Manager)
+
