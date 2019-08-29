@@ -1,10 +1,9 @@
 ## Start Task Manager:
 1. Run the `task_manager.py` script
    
-   <img src="http://ww1.sinaimg.cn/large/006y8mN6ly1g696ntf8ghj30w40nk0uy.jpg" width=50% height=50% />
+   <img src="https://tva1.sinaimg.cn/large/006y8mN6ly1g6h37hv4fnj30vu0nognw.jpg" width=50% height=50% />
 
-
-2. Enter the task number you'd like to run, `[k]` to kill a thread and `[q]` to quit the task manager
+2. Enter the task number you'd like to run, `[k]` to kill a thread, `[q]` to quit the task manager and `[r]` to reload newly added task options(just like refreshing).
    Follow the instructions and type in the correct numbers (put in `enter` to use the default settings of parameters)
 
 - Run a task normally 
