@@ -14,6 +14,10 @@
 
 The architecture of CNN used to classifying tweets text follows the work in [Convolutional neural networks for sentence classification](https://arxiv.org/abs/1408.5882).
 
+The following code defines the architecture of CNN, the parameter `vocab_len` is the length of vocabulary for word embedding and `weights` is the initial weights for word embedding.
+
+The first layer of the network is the Embedding layer. User can decide to use single or multiple embedding
+
 ```python
 class CNN_Text(nn.Module):
 
