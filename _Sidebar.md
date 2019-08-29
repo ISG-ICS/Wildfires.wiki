@@ -3,3 +3,4 @@
   * [Fronend Layer Usage](https://github.com/Yicong-Huang/Wildfires/wiki/Frontend-Layers-Usage)
   * [Task Manager Usage](https://github.com/Yicong-Huang/Wildfires/wiki/Usage-Of-Task-Manager)
   * [Text Classification using CNN](https://github.com/Yicong-Huang/Wildfires/wiki/Text-Classification-using-CNN)
+  * [ResNet50 In Image Classification](https://github.com/Yicong-Huang/Wildfires/wiki/ResNet50-In-Image-Classification)
