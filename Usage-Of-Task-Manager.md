@@ -18,6 +18,14 @@
   The selected task is now running and you can see that the number behind that task has increased by 1
   which means there is a task of this kind running
 
+- Run several tasks at the same time
+  
+  <img src="https://tva1.sinaimg.cn/large/006y8mN6ly1g6h3hxp212j30gq0hiabn.jpg" width=50% height=50% />
+  
+  Our task manager supports user to run several tasks at the same time.
+  
+  You can either run different tasks or run the same kind of task several times.
+
 - Kill a running task
 
    <img src="https://tva1.sinaimg.cn/large/006y8mN6ly1g6h3dy13y1j30t00zotcl.jpg" width=50% height=50% />
