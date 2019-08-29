@@ -4,4 +4,5 @@
 - Documentation (Technique for our Wildfires platform!)
     - [Fronend Layer Usage](https://github.com/Yicong-Huang/Wildfires/wiki/Frontend-Layers-Usage)
     - [Task Manager Usage](https://github.com/Yicong-Huang/Wildfires/wiki/Usage-Of-Task-Manager)
+    - [Text Classification using CNN](https://github.com/Yicong-Huang/Wildfires/wiki/Text-Classification-using-CNN)
 
