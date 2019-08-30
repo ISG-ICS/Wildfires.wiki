@@ -83,7 +83,7 @@ class CNN_Text(nn.Module):
 To embed each word as a vector, I download an existed embedding file `GoogleNews-vectors-negative300.bin` from website, the vocabulary of which contains 3,000,000 different words. Through embedding, each word's dimension changes from `[1, 1]` to `[1, 300]`.
 
 ## Dataset Preparation
-
+#### training dataset
 Use this sql to select 468 tweets records from database which are labeled to be true(0).
 ```sql
 SELECT text from records where label1 = 0 
@@ -93,6 +93,7 @@ Use this sql to select 532 tweets records from database which are labeled to be 
 SELECT text from records where label1 = 1 
 ```
 
+So in all the training dataset contains 1000 different tweet records.
 
 
 ## Author
