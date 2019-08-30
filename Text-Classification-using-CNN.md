@@ -4,8 +4,8 @@
 
 ## Contents
 - TextCNN Module Architecture
-- Dataset Preparation
 - Word Embedding
+- Dataset Preparation
 - Training & Testing
 - Performance
 - Author
@@ -21,6 +21,8 @@ The following code defines the architecture of CNN.
 After embedding, each word, which is represented by index, will be transformed to a vector with length 300.
 
 - Then define three parallel convolutional layers, following three ReLU layers and three MaxPool layers.
+
+- After the final softmax layer, you can get a vector of length 2 for each tweet, indicating the probability result of the tweet to be wildfire or not wildfire related. To be detail, the probability in position of index 0 represents the probability to be real wildfire.
 
 ```python
 class CNN_Text(nn.Module):
@@ -74,6 +76,21 @@ class CNN_Text(nn.Module):
 
         return logit
 
+```
+
+## Word Embedding
+
+To embed each word as a vector, I download an existed embedding file `GoogleNews-vectors-negative300.bin` from website, the vocabulary of which contains 3,000,000 different words. Through embedding, each word's dimension changes from `[1, 1]` to `[1, 300]`.
+
+## Dataset Preparation
+
+Use this sql to select 468 tweets records from database which are labeled to be true(0).
+```sql
+SELECT text from records where label1 = 0 
+```
+Use this sql to select 532 tweets records from database which are labeled to be false(1).
+```sql
+SELECT text from records where label1 = 1 
 ```
 
 
