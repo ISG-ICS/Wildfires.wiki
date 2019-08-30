@@ -20,7 +20,7 @@ The following code defines the architecture of CNN.
 - The first layer of the network is the Embedding layer. User can decide to use single or multiple embedding layers.
 After embedding, each word, which is represented by index, will be transformed to a vector with length 300.
 
-- Then define 3 parallel convolutional layers
+- Then define three parallel convolutional layers, following three ReLU layers and three MaxPool layers.
 
 ```python
 class CNN_Text(nn.Module):
