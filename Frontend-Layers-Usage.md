@@ -8,7 +8,7 @@
 
 
 **2. Heatmap Layer**
-* Data Source: Chart of "historical_temperature" in
+* Data Source: Chart of "historical_temperature"
 * Activate: Check the checkbox in the right-upper corner
 
 **3. Dotmap Layer**
