@@ -1,4 +1,5 @@
 **1. Clickbox Layer**
+* Data Source:
 * Activate: Click any point on the map and hold for 1 second
 * Performance: Shows up the first popup with latlng info of this point, then shows up the second popup with 3 charts
 
