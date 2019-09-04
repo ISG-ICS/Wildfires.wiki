@@ -1,9 +1,14 @@
 **1. Clickbox Layer**
-* Data Source:
+* Data Source: PRISM data of temperature, relative soiled moisture and precipitation.
+* Time Frequency: Update every 24 hours.
+* Your Processing: Use aggregation method query to calculate the average of the maximum data during 24 hours of each type of data in a circle.
+
 * Activate: Click any point on the map and hold for 1 second
-* Performance: Shows up the first popup with latlng info of this point, then shows up the second popup with 3 charts
+* Performance: Shows up the first popup with latlng info of this point, then shows up the second popup with 3 charts <br/>[first chart is moisture data; second chart is temperature data; third chart is precipitation data].
+
 
 **2. Heatmap Layer**
+* Data Source: Chart of "historical_temperature" in
 * Activate: Check the checkbox in the right-upper corner
 
 **3. Dotmap Layer**
