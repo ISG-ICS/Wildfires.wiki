@@ -33,6 +33,7 @@ If a tweet seems to talking about a real wildfire but the expression is equivoca
   - *"It's so hazy out here in Hood River. I wonder if it's smoke from the wildfires? I thought they were pretty far away... A new wildfire?"*
 
 ## Dataset Preparation
+For more details of building dataset and `dataloader`, please checkout to `yutong-text-cnn` branch and check `Wildfires/yutong_nlp/textcnn_mine/mydatasets_embed.py`. 
 #### training dataset
 Use this sql to select 468 tweets records from database which are labeled to be true(0).
 ```sql
@@ -135,6 +136,8 @@ To train the model, use following code to call the train method:
 import train
 train.train(train_loader, validate_loader, test_loader, model, my_loss, weight, args)
 ```
+
+To test the model during training process, call `train.eval` method to evaluate the accuracy and loss of the model.
 
 ## Performance
 Model Name | Accuracy | Specificity | Precision | Recall (TPR) | F1 | False Positive Rate (FPR) 
