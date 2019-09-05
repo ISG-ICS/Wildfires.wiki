@@ -122,7 +122,16 @@ class CNN_Text(nn.Module):
 
 To embed each word as a vector, I download an existed embedding file `GoogleNews-vectors-negative300.bin` from website, the vocabulary of which contains 3,000,000 different words. Through embedding, each word's dimension changes from `[1, 1]` to `[1, 300]`.
 
+```python
+gensim_model = KeyedVectors.load_word2vec_format(self.read_path + 'GoogleNews-vectors-negative300.bin',
+                                                         binary=True)
+vocab = gensim_model.vocab
+vocab_len = len(vocab)
+weights = gensim_model.vectors
+```
+
 ## Training & Testing
+For more details of training and testing process, please checkout to `yutong-text-cnn` branch and check `Wildfires/yutong_nlp/textcnn_mine/train.py`. 
 Here are several highlighted training parameters:
 - learning rate: 0.001
 - epochs: 4
