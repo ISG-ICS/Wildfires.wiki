@@ -130,6 +130,12 @@ Here are several highlighted training parameters:
 - optimizer: Adam
 - loss function: Cross Entropy
 
+To train the model, use following code to call the train method:
+```python
+import train
+train.train(train_loader, validate_loader, test_loader, model, my_loss, weight, args)
+```
+
 ## Performance
 Model Name | Accuracy | Specificity | Precision | Recall (TPR) | F1 | False Positive Rate (FPR) 
 ---- | --- | --- | --- | --- | --- | ---
