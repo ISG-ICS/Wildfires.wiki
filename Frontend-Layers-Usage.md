@@ -1,4 +1,4 @@
-**1. Clickbox Layer**
+## **1. Clickbox Layer**
 * Data Source: PRISM data of temperature, relative soiled moisture and precipitation.
 * Time Frequency: Update every 24 hours.
 * Your Processing: Use aggregation method query to calculate the average of the maximum data during 24 hours of each type of data in a circle.
@@ -7,20 +7,20 @@
 * Performance: Shows up the first popup with latlng info of this point, then shows up the second popup with 3 charts <br/>[first chart is moisture data; second chart is temperature data; third chart is precipitation data].
 
 
-**2. Heatmap Layer**
+## **2. Heatmap Layer**
 * Data Source: Chart of "historical_temperature" updated till July 8th 2019.
 * Time Frequency: Update every 6 hours. [00:00 06:00 12:00 18:00]
 * Your Processing: Use SQL to get the second last data temperature to display.
 * Activate: Check the checkbox in the right-upper corner
 
-**3. Dotmap Layer**
+## **3. Dotmap Layer**
 * Data Source: Chart of "historical_temperature" updated till July 8th 2019.
 * Time Frequency: Update every 6 hours. [00:00 06:00 12:00 18:00]
 * Your Processing: Use SQL to get the second last data temperature to display.
 * Activate: Drag the 2 blue bars to set lower and upper bounds of temperature correspondingly in the left sidebar
 * Performance: Display region with different color layers which satisfy the bounds set
 
-**4. Fire Tweet Layer**
+## **4. Fire Tweet Layer**
 * Data Source: Tweet API provided officially.
 * Time Frequency: Real time.
 * Your Processing: Initially use query to get all tweets since 2016.01.01 with [Geolocation, time, id]. Send id to the backend each time when user hold on tweet and data of user name, profile, photo, text and image.
