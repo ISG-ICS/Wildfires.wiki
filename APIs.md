@@ -3,6 +3,8 @@
 ## 1. /data
 
 ### [POST] /data/aggregation
+get point-aggregation within a specific radius<br/>
+data source is the PRISM table and RECORDS table
 * parameter: JSON
 ```
 {
@@ -22,7 +24,11 @@
 }
 ```
 
+
+
+### [POST] /data/soilw & 
 ### [POST] /data/temp
+(unused) these 2 APIs provide soil moisture and temperature within user screen
 * parameter: json
 ```
 {
@@ -40,10 +46,34 @@
 {lat: 39.25, lng: 289, temperature: 299},
  ... ]
 ```
+### [POST] /data/wind
+global wind. from a static file
+* parameter: none
+* return: json
+
+
+### [POST] /data/recent-temp
+gives the second lastest data for temperature within ractangle around US
+* parameter: none
+* return: json
+```
+[
+{lat: 39.25, lng: 285.75, temperature: 301},
+{lat: 39.25, lng: 287.75, temperature: 299},
+{lat: 39.25, lng: 289, temperature: 299},
+ ... ]
+```
+
+### [POST] /data/fire-polygon
+**TBD**
+### [POST] /data/fire-with-id
+**TBD**
 
 ## 2. /search
 
 ### [GET] /search
+search administrative boundaries
+<br/>support region_id as integer, full-name as string and abbreviated state name as 2-letter string
 * parameter:<br/>
 ```
 keyword=CA
@@ -55,6 +85,8 @@ keyword=CA
 ```
 
 ### [POST] /search/boundaries
+get administrative boundaries within specific bounding box
+<br/>will DB stored procedure (boundaries.sql)
 * parameter: JSON<br/>
 ```
 {
@@ -75,5 +107,40 @@ keyword=CA
 
 ...
 
+]
+```
+
+## 3. /dropDownMenu
+### [GET] /dropDownMenu
+auto-completion relies on this API.
+<br/>frontend send user types through userInput,
+<br/>this API perform DB query through stored procedure (autocomplete.sql)
+
+* parameter:<br/>
+```
+userInput=Irv
+```
+* return: JSON<br/>
+```
+[]
+```
+
+## 4. /
+### /wildfire-prediction
+provide predicted wildfires
+* parameter: JSON
+```
+{
+    "northEast":{"lat":32.421541, "lon":-84.960397},
+    "southWest":{"lat":32.421541, "lon":-84.960397},
+    "startDate":"2019-07-30T15:37:27Z",
+    "endDate":"2019-07-30T15:37:27Z"
+}
+```
+* return: JSON<br/>
+```
+[
+    {"long": long, "lat": lat, "nlp": nlp, "text": text},
+    ...
 ]
 ```
