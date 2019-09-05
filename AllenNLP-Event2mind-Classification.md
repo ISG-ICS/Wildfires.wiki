@@ -7,6 +7,7 @@
 - Event2mind Downloading
 - Event2mind Prediction
 - Code Reference
+- Author
 
 ## AllenNLP Introduction
 Official Website: [AllenNLP](https://allennlp.org/)
