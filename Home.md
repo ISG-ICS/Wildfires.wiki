@@ -7,3 +7,4 @@
     - [Text Classification using CNN](https://github.com/Yicong-Huang/Wildfires/wiki/Text-Classification-using-CNN)
     - [ResNet50 In Image Classification](https://github.com/Yicong-Huang/Wildfires/wiki/ResNet50-In-Image-Classification)
     - [Time Series Component](https://github.com/Yicong-Huang/Wildfires/wiki/Time-series-component)
+    - [Task Manager's task implementation](https://github.com/Yicong-Huang/Wildfires/wiki/Task-Manager's-task-implementation)
