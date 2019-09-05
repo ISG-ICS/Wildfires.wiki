@@ -122,7 +122,10 @@ userInput=Irv
 ```
 * return: JSON<br/>
 ```
-[]
+[
+    [cityName, countyName, stateName],
+    ...
+]
 ```
 
 ## 4. /
@@ -141,6 +144,29 @@ provide predicted wildfires
 ```
 [
     {"long": long, "lat": lat, "nlp": nlp, "text": text},
+    ...
+]
+```
+
+## 5. /tweet
+### [GET] /tweet/tweet-from-id
+get detail of specific tweet
+* parameter:
+```
+tweet_id=1074292053801140224
+```
+* return: JSON<br/>
+```
+{"id", "create_at", "text", "user", "profilePic", "image"}
+```
+
+### [GET] /tweet/fire-tweet
+gives all historical tweets objects with id
+* parameter: none
+* return: JSON<br/>
+```
+[
+    {"create_at", "long", "lat", "id"},
     ...
 ]
 ```
