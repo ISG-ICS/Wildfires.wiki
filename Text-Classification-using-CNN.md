@@ -131,7 +131,8 @@ weights = gensim_model.vectors
 ```
 
 ## Training & Testing
-For more details of training and testing process, please checkout to `yutong-text-cnn` branch and check `Wildfires/yutong_nlp/textcnn_mine/train.py`. 
+For more details of training and testing process, please checkout to `yutong-text-cnn` branch and check `Wildfires/yutong_nlp/textcnn_mine/train.py`. And for more details of all the arguments value, please checkout to `yutong-text-cnn` branch and check `Wildfires/yutong_nlp/textcnn_mine/main.py`. 
+
 Here are several highlighted training parameters:
 - learning rate: 0.001
 - epochs: 4
