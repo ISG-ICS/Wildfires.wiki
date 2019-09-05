@@ -3,12 +3,51 @@
 # 🚘 How to use CNN to do classification on tweets text?
 
 ## Contents
+- Data Labeling Standard
+- Dataset Preparation
 - TextCNN Module Architecture
 - Word Embedding
-- Dataset Preparation
 - Training & Testing
 - Performance
 - Author
+
+## Data Labeling Standard [*TO BE IMPROVED*]
+
+For each tweets record, it needs three labeler: `Label1`, `Label2`, and `Judge`. The label should be `0`, `1` or `2`. \
+`0` represents for `true`, `1` represents for `false`, and `2` represents for `not sure`.
+
+- **When should a labeler label a record to be *true*?** \
+If a tweet is talking about a real wildfire or some wildfire smoke in recent time(not history), and within a close distance, then we label this record to be true. Here follows some examples:
+  - *"Wildfire just to the north of us Windy as hell #sonomacounty #kron4 #wildfire"*
+  - *"Biggest threat to homes this am is wildfire coming down from Annadel State Park to White Oak. Calm winds mean fire slow moving. @CBSSF"*
+  - *"Oregons Wildfire right now is hella fucking up washingtons Sky like I can almost stare at the sun and not be affected."*
+
+- **When should a labeler label a record to be *false*?** \
+If a tweet is not talking about a real wildfire or smoke, or is talking about historical wildfires or wildfires very far away, then we label it to be false. Here follows some examples:
+  - *"Wow, Wildfire is such a good song @ddlovato"*
+  - *"BREAKING: Illegal Muslim From Iran Arrested For Starting California Wildfire"*
+
+- **When should a labeler label a record to be *not sure*?** \
+If a tweet seems to talking about a real wildfire but the expression is equivocal. You can't tell the exact information like  when and where the wildfire happens. Here follows some examples:
+  - *"Wildfire...."*
+  - *"It's so hazy out here in Hood River. I wonder if it's smoke from the wildfires? I thought they were pretty far away... A new wildfire?"*
+
+## Dataset Preparation
+#### training dataset
+Use this sql to select 468 tweets records from database which are labeled to be true(0).
+```sql
+SELECT text from records where label1 = 0 
+```
+Use this sql to select 532 tweets records from database which are labeled to be false(1).
+```sql
+SELECT text from records where label1 = 1 
+```
+
+So in all the training dataset contains 1000 different tweet records.
+
+#### testing dataset
+Use similar sql statement to select 528 tweets records from database where `label2 = 0 and label1 is null` or `label2 = 1 and label1 is null`, in order to make testing data different from training data.
+
 
 ## TextCNN Module Architecture
 
@@ -82,19 +121,19 @@ class CNN_Text(nn.Module):
 
 To embed each word as a vector, I download an existed embedding file `GoogleNews-vectors-negative300.bin` from website, the vocabulary of which contains 3,000,000 different words. Through embedding, each word's dimension changes from `[1, 1]` to `[1, 300]`.
 
-## Dataset Preparation
-#### training dataset
-Use this sql to select 468 tweets records from database which are labeled to be true(0).
-```sql
-SELECT text from records where label1 = 0 
-```
-Use this sql to select 532 tweets records from database which are labeled to be false(1).
-```sql
-SELECT text from records where label1 = 1 
-```
+## Training & Testing
+Here are several highlighted training parameters:
+- learning rate: 0.001
+- epochs: 4
+- batch size: 64
+- padding length: 64
+- optimizer: Adam
+- loss function: Cross Entropy
 
-So in all the training dataset contains 1000 different tweet records.
-
+## Performance
+Model Name | Accuracy | Specificity | Precision | Recall (TPR) | F1 | False Positive Rate (FPR) 
+---- | --- | --- | --- | --- | --- | ---
+TextCNN | 0.8201 |0.8658|0.8826|0.7845|0.8307|0.1342|
 
 ## Author
 Yutong Wang / [@RainyTong](https://github.com/RainyTong)
