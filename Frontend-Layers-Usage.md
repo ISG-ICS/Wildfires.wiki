@@ -10,7 +10,7 @@
 ## **2. Heatmap Layer**
 * Data Source: Chart of "historical_temperature" updated till July 8th, 2019.
 * Time Frequency: Update every 6 hours. [00:00 06:00 12:00 18:00]
-* Your Processing: Use SQL to get the second last data temperature to display.
+* Your Processing: Use common query to get the second lastest temperature data to display
 * Activate: Check the checkbox in the right-upper corner
 * Performance: Shows the overall heatmap of temperature in the US. The time is always the lastest in database (July 8th)
 
