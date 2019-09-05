@@ -3,4 +3,4 @@
 |Clickbox Layer       | PRISM                  | 24 Hours                      | Use aggregation method query to calculate the average of the maximum data during 24 hours of each type of data in a circle|
 |Heatmap Layer        | Noaa                   | 6 Hours [00:00 06:00 12:00 18:00]   | Use common query to get the second lastest temperature data to display|
 |Dotmap Layer         | Noaa                   | 6 Hours [00:00 06:00 12:00 18:00]   | Use common query to get the second lastest temperature data to display|
-|Fire Tweet Layer     | Twitter                | Real time (1 second)          | Initially use query to get all tweets since 2016.01.01 with [Geolocation, time, id]; Send id to the backend each time when user hold on tweet and data of user name, profile, photo, text and image |         
+|Fire Tweet Layer     | Twitter                | Real time (1 second)          | Initially use query to get all tweets since 2016.01.01 with [Geolocation, time, id]; Send id to the backend each time when user hold on tweet and  use left join query to send data of user name, profile, photo, text and image |         
