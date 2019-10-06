@@ -1,6 +1,6 @@
 # Welcome to the Wildfires wiki!
 
-- [Quick Start](https://github.com/ISG-ICS/Wildfires/wiki/Quick-Start) (Use Wildfires in our website!)
+- [Developer Start Guidance](https://github.com/ISG-ICS/Wildfires/wiki/Developer-Setup-Guidance) How to contribute to this project
 - Documentation (Technique for our Wildfires platform!)
     - [Fronend Layer Usage](https://github.com/ISG-ICS/Wildfires/wiki/Frontend-Layers-Usage)
     - [Task Manager Usage](https://github.com/ISG-ICS/Wildfires/wiki/Usage-Of-Task-Manager)
