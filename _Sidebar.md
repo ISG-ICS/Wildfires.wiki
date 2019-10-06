@@ -1,4 +1,4 @@
-* [Developer Start Guidance](https://github.com/ISG-ICS/Wildfires/wiki/Developer-Setup-Guidance) 
+* [Developer Start Guidance](https://github.com/ISG-ICS/Wildfires/wiki/Developer-Start-Guidance) 
 * Documentation
   * [Fronend Layer Usage](https://github.com/Yicong-Huang/Wildfires/wiki/Frontend-Layers-Usage)
   * [Data for Frontend](https://github.com/Yicong-Huang/Wildfires/wiki/Data-for-Frontend)
