@@ -26,7 +26,16 @@ The tested version is `gdal@2.4.2`
 
 The tested version is `postgresql@11.5_1`
 
+### Then install Python packages:
+run `pip3 install -r requirements.txt`
 
+ - if run into the error below:
+```
+    ld: library not found for -lssl
+    clang: error: linker command failed with exit code 1 (use -v to see invocation)
+    error: command 'gcc' failed with exit status 1
+```
+check this [page](https://stackoverflow.com/questions/26288042/error-installing-psycopg2-library-not-found-for-lssl)
 
 # Linux (CentOS):
 We are using CentOS 7 as the deployment server. If you are using other linux or unix based system to develop, you are responsible to make sure it works or its dependencies work on CentOS 7
