@@ -22,7 +22,7 @@
 The tested version is `gdal@2.4.2`
 
 ### Install PostgreSQL:
-`brew intall postgresql`
+`brew install postgresql`
 
 The tested version is `postgresql@11.5_1`
 
