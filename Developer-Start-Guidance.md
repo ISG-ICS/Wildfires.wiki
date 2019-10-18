@@ -27,7 +27,14 @@ The tested version is `gdal@2.4.2`
 The tested version is `postgresql@11.5_1`
 
 ### Then install Python packages:
-run `pip3 install -r requirements.txt`
+
+* Recommend to use a python virtualenv:
+`pip install virtualenv`
+create a virtual environment called venv: `virtualenv venv` or `python3 -m venv venv`
+then activate venv:`source venv/bin/activate`
+
+* Install all requirements:
+run `cat requirements.txt | xargs pip install`
 
  - if run into the error below:
 ```
@@ -42,3 +49,6 @@ We are using CentOS 7 as the deployment server. If you are using other linux or 
 
 ### to be filled...
 to be filled...
+
+
+
