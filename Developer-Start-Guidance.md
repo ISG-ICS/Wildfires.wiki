@@ -51,6 +51,7 @@ We are using Ubuntu as the deployment server. If you are using other linux or un
 `sudo apt-get install python3.6`
 
   (To see which version of Python 3 you have installed, open a command prompt and run `python3 --version`)
+
 The tested version is `Python 3.6.8`
 
 ### Install gdal:
@@ -62,9 +63,12 @@ The tested version is `Python 3.6.8`
 ### Then install Python packages:
 1. Make sure you have pop available, you can check this by running:`pip3 --version`
    if pip isn't already installed, then running:`sudo apt install python3-venv python3-pip`
+
 1. While pip alone is sufficient to install from pre-built binary archives, up to date copies of the setuptools and wheel projects are useful to ensure you can also install from source archives:
    `python -m pip install --upgrade pip setuptools wheel`
+
 1. Recommend to create a virtual environment:`python3 -m venv <DIR>`.Then activate venv: `source <DIR>/bin/activate`
+
 1. Install all requirements:
 First `pip3 freeze > requirements.txt`. Then `pip3 install -r requirements.txt`
 
