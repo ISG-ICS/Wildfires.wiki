@@ -49,6 +49,7 @@ We are using Ubuntu as the deployment server. If you are using other linux or un
 
 ### Install Python 3.6+:
 `sudo apt-get install python3.6`
+
   (To see which version of Python 3 you have installed, open a command prompt and run `python3 --version`)
 The tested version is `Python 3.6.8`
 
