@@ -66,13 +66,13 @@ The tested version is `Python 3.6.8`
    if pip isn't already installed, then running:`sudo apt-get install python3-pip`
 
  - if run into the error below:
-![](C:\Users\Lenovo\Desktop\C@Y214%1Z)$_D[MLFTL(`}V.png)
 ```
-    ld: library not found for -lssl
-    clang: error: linker command failed with exit code 1 (use -v to see invocation)
-    error: command 'gcc' failed with exit status 1
+    Reading package lists... Done
+    Building dependency tree
+    Reading state information...Done
+    E: Unable to locate package python3-pip
 ```
-check this [page](https://stackoverflow.com/questions/26288042/error-installing-psycopg2-library-not-found-for-lssl)
+check this [page](https://askubuntu.com/questions/672808/sudo-apt-get-install-python-pip-is-failing)
 
 1. While pip alone is sufficient to install from pre-built binary archives, up to date copies of the setuptools and wheel projects are useful to ensure you can also install from source archives:
    `python3 -m pip install --upgrade pip setuptools wheel`
@@ -82,12 +82,32 @@ check this [page](https://stackoverflow.com/questions/26288042/error-installing-
 1. Install all requirements:
 First `pip3 freeze > requirements.txt`. Then `cat Wildfires/requirements.txt | xargs pip3 install`
 
- - if run into the error below:
+ - when install torch, if run into the error below:
 ```
-    ld: library not found for -lssl
-    clang: error: linker command failed with exit code 1 (use -v to see invocation)
-    error: command 'gcc' failed with exit status 1
+    MemoryError
 ```
-check this [page](https://stackoverflow.com/questions/26288042/error-installing-psycopg2-library-not-found-for-lssl)
+check this [page](https://pytorch.org/) You can run the install command based on your preferences and the environmrnt.
+
+ - when install pybrib, if run into the error below:
+```
+    ImportError: eithor pyproj or basemap required
+```
+You can install pyproj package manually first by running    `pip3 install pyproj`
+
+ - when install gadl==2.4.2, if run into the error below:
+```
+    error: command 'x86_64-linux-gnu-gcc' failed with exit status 1
+```
+Try to run:
+```
+    sudo add-apt-repository -y ppa:ubuntugis/ubuntugis-unstable
+    sudo apt update
+    sudo apt upgrade
+    sudo apt install gdal-bin libgadal-dev
+    pip3 install gadl==2.4.2
+```
+
+
+
 
 
