@@ -47,7 +47,9 @@ check this [page](https://stackoverflow.com/questions/26288042/error-installing-
 # Linux (Ubuntu):
 We are using Ubuntu as the deployment server. If you are using other linux or unix based system to develop, you are responsible to make sure it works or its dependencies work on Ubuntu
 
-### Git clone Wildfires:`git clone https://github.com/ISG-ICS/Wildfires.git`
+### Git clone Wildfires:
+`git clone https://github.com/ISG-ICS/Wildfires.git`
+
 ### Install Python 3.6+:
 `sudo apt-get install python3.6`
 
@@ -64,7 +66,6 @@ The tested version is `Python 3.6.8`
 ### Then install Python packages:
 1. Make sure you have pop available, you can check this by running:`pip3 --version`
    if pip isn't already installed, then running:`sudo apt-get install python3-pip`
-
  - if run into the error below:
 ```
     Reading package lists... Done
@@ -72,21 +73,21 @@ The tested version is `Python 3.6.8`
     Reading state information...Done
     E: Unable to locate package python3-pip
 ```
-check this [page](https://askubuntu.com/questions/672808/sudo-apt-get-install-python-pip-is-failing)
+Please check this [page](https://askubuntu.com/questions/672808/sudo-apt-get-install-python-pip-is-failing)
 
 1. While pip alone is sufficient to install from pre-built binary archives, up to date copies of the setuptools and wheel projects are useful to ensure you can also install from source archives:
-   `python3 -m pip install --upgrade pip setuptools wheel`
+    `python3 -m pip install --upgrade pip setuptools wheel`
 
 1. Recommend to create a virtual environment:`python3 -m venv venv`.Then activate venv: `source venv/bin/activate`
 
-1. Install all requirements:
-First `pip3 freeze > requirements.txt`. Then `cat Wildfires/requirements.txt | xargs pip3 install`
+1.  Install all requirements:
+ `cat Wildfires/requirements.txt | xargs pip3 install`
 
  - when install torch, if run into the error below:
 ```
     MemoryError
 ```
-check this [page](https://pytorch.org/) You can run the install command based on your preferences and the environmrnt.
+Please check this [page](https://pytorch.org/). You can run the install command based on your preferences and the environmrnt.
 
  - when install pybrib, if run into the error below:
 ```
