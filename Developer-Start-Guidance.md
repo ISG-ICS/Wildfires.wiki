@@ -75,12 +75,12 @@ The tested version is `Python 3.6.8`
 ```
 Please check this [page](https://askubuntu.com/questions/672808/sudo-apt-get-install-python-pip-is-failing)
 
-1. While pip alone is sufficient to install from pre-built binary archives, up to date copies of the setuptools and wheel projects are useful to ensure you can also install from source archives:
+2. While pip alone is sufficient to install from pre-built binary archives, up to date copies of the setuptools and wheel projects are useful to ensure you can also install from source archives:
     `python3 -m pip install --upgrade pip setuptools wheel`
 
-1. Recommend to create a virtual environment:`python3 -m venv venv`.Then activate venv: `source venv/bin/activate`
+3. Recommend to create a virtual environment:`python3 -m venv venv`.Then activate venv: `source venv/bin/activate`
 
-1.  Install all requirements:
+4.  Install all requirements:
  `cat Wildfires/requirements.txt | xargs pip3 install`
 
  - when install torch, if run into the error below:
