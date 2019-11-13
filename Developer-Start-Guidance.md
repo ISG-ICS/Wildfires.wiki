@@ -78,7 +78,7 @@ Please check this [page](https://askubuntu.com/questions/672808/sudo-apt-get-ins
 2. While pip alone is sufficient to install from pre-built binary archives, up to date copies of the setuptools and wheel projects are useful to ensure you can also install from source archives:
     `python3 -m pip install --upgrade pip setuptools wheel`
 
-3. Recommend to create a virtual environment:`python3 -m venv venv`.
+3. Recommend to create a virtual environment:`python3 -m venv venv`
    Then activate venv: `source venv/bin/activate`
 
 4.  Install all requirements:
